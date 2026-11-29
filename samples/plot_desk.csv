@@ -1,0 +1,11 @@
+PlotCode,ApplicantName,Email,SessionDate,HoursRequested,Notes
+A3,Mira Chen,mira.chen@example.com,2026-05-12,2,Morning water round
+A9,Tomas Reed,tomas.reed@example.com,2026-05-12,2,Unknown plot
+,Anika Shah,anika.shah@example.com,2026-05-13,2,Missing plot code
+B2,Luca Ortega,,2026-05-14,2,Missing email
+B4,Elena Voss,elena.voss@example.com,not-a-date,2,Unreadable date
+C1,Jonah Pike,not-an-email,2026-05-15,2,Malformed email
+C2,Priya Nair,priya.nair@example.com,2026-05-16,9,Hours above cap
+A1,Samir Cole,samir.cole@example.com,2026-12-01,2,Outside season
+A1,Mira Chen,mira.chen@example.com,2026-05-20,2,Path edging
+A2,Tomas Reed,tomas.reed@example.com,2026-05-20,3,Compost turn
