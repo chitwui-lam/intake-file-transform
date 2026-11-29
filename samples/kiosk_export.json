@@ -1,0 +1,54 @@
+{
+  "desk": "kiosk",
+  "exported_on": "2026-05-01",
+  "submissions": [
+    {
+      "person": {
+        "full_name": "Priya Nair",
+        "mail": "priya.nair@example.com"
+      },
+      "booking": {
+        "plot": "C3",
+        "date": "2026-06-02",
+        "hours": 2
+      },
+      "note": "Seed swap table"
+    },
+    {
+      "person": {
+        "full_name": "Samir Cole",
+        "mail": "samir.cole@example.com"
+      },
+      "booking": {
+        "plot": "C4",
+        "date": "2026-06-02",
+        "hours": 3
+      },
+      "note": "Tool shed tidy"
+    },
+    {
+      "person": {
+        "full_name": "Mira Chen",
+        "mail": "mira.chen@example.com"
+      },
+      "booking": {
+        "plot": "A4",
+        "date": "2026-06-03",
+        "hours": 0
+      },
+      "note": "Hours below minimum"
+    },
+    {
+      "person": {
+        "full_name": "Elena Voss",
+        "mail": "elena.voss@example.com"
+      },
+      "booking": {
+        "plot": "A5",
+        "date": "2026-06-04",
+        "hours": 2
+      },
+      "note": "Herb bed check"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Fictional Willowmere Community Garden booking rules.
+# Plots, dates, and names in this demo are invented.
+
+season_start: "2026-04-01"
+season_end: "2026-10-31"
+hours_min: 1
+hours_max: 4
+allowed_plots:
+  - A1
+  - A2
+  - A3
+  - A4
+  - A5
+  - A6
+  - B1
+  - B2
+  - B3
+  - B4
+  - B5
+  - B6
+  - C1
+  - C2
+  - C3
+  - C4
